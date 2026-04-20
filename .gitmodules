@@ -1,9 +1,0 @@
-[submodule "data/repos/claude-code-action"]
-	path = data/repos/claude-code-action
-	url = https://github.com/anthropics/claude-code-action.git
-[submodule "data/repos/genai-code-review"]
-	path = data/repos/genai-code-review
-	url = https://github.com/cirolini/genai-code-review.git
-[submodule "data/repos/opencode"]
-	path = data/repos/opencode
-	url = https://github.com/anomalyco/opencode.git
