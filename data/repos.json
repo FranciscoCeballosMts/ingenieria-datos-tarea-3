@@ -1,16 +1,69 @@
 {
     "repositories": [
         {
-            "url": "https://github.com/anthropics/claude-code-action.git",
-            "path": "data/repos/claude-code-action"
-        },
-        {
-            "url": "https://github.com/cirolini/genai-code-review.git",
-            "path": "data/repos/genai-code-review"
-        },
-        {
-            "url": "https://github.com/anomalyco/opencode.git",
-            "path": "data/repos/opencode"
+            "url":"https://github.com/linuxfoundation/lfx-v1-sync-helper",
+            "path":"data/repos/lfx-v1-sync-helper"
         }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/lfx-v2-ui",
+            "path":"data/repos/lfx-v2-ui"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/crowd.dev",
+            "path":"data/repos/crowd.dev"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/lfevents",
+            "path":"data/repos/lfevents"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/insights",
+            "path":"data/repos/insights"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/lfx-mcp",
+            "path":"data/repos/lfx-mcp"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/lfx-v2-auth-service",
+            "path":"data/repos/lfx-v2-auth-service"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/lfx-v2-project-service",
+            "path":"data/repos/lfx-v2-project-service"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/lfx-v2-meeting-service",
+            "path":"data/repos/lfx-v2-meeting-service"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/claude-cost",
+            "path":"data/repos/claude-cost"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/lfx-skills",
+            "path":"data/repos/lfx-skills"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/lfx-v2-persona-service",
+            "path":"data/repos/lfx-v2-persona-service"
+        }
+        ,
+        {
+            "url":"https://github.com/linuxfoundation/lfx-v2-mailing-list-service",
+            "path":"data/repos/lfx-v2-mailing-list-service"
+        }
+
     ]
 }
